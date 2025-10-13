@@ -346,7 +346,8 @@ plt.show()
 ```
 
 <img width="1021" height="771" alt="image" src="https://github.com/user-attachments/assets/dcc4eb4c-a55e-460c-8da2-f9f67b09cbbd" />
-```
+
+
 # Result:
 Thus the program to Perform Data Visualization using matplot python library for the given datas is been implemented.
 
